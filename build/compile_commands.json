@@ -1,0 +1,104 @@
+[
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\C2DMovie.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\C2DMovie.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/C2DMovie.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/C2DMovie.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\C3DMovie.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\C3DMovie.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/C3DMovie.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/C3DMovie.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CCinemaSystem.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CCinemaSystem.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CCinemaSystem.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CCinemaSystem.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CCustomer.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CCustomer.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CCustomer.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CCustomer.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CMovie.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CMovie.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CMovie.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CMovie.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CMyString.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CMyString.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CMyString.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CMyString.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CPerson.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CPerson.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CPerson.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CPerson.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CRoom.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CRoom.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CRoom.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CRoom.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CSeat.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CSeat.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CSeat.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CSeat.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CShowtime.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CShowtime.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CShowtime.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CShowtime.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CStaff.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CStaff.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CStaff.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CStaff.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CStandardTicket.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CStandardTicket.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CStandardTicket.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CStandardTicket.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CStudentTicket.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CStudentTicket.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CStudentTicket.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CStudentTicket.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CTicket.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CTicket.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CTicket.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CTicket.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CUtils.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CUtils.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CUtils.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CUtils.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\CVIPTicket.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\CVIPTicket.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CVIPTicket.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/CVIPTicket.cpp.obj"
+},
+{
+  "directory": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles\\CINESTAR.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\CINESTAR.dir\\Source\\main.cpp.obj -c D:\\HCMUS\\OOP\\LYTHUYET\\CINESTAR\\Source\\main.cpp",
+  "file": "D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/main.cpp",
+  "output": "CMakeFiles/CINESTAR.dir/Source/main.cpp.obj"
+}
+]

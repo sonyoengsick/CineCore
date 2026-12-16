@@ -1,0 +1,3 @@
+D:/HCMUS/OOP/LYTHUYET/CINESTAR/build/CMakeFiles/CINESTAR.dir
+D:/HCMUS/OOP/LYTHUYET/CINESTAR/build/CMakeFiles/edit_cache.dir
+D:/HCMUS/OOP/LYTHUYET/CINESTAR/build/CMakeFiles/rebuild_cache.dir
