@@ -146,4 +146,5 @@ CMakeFiles/CINESTAR.dir/Source/C3DMovie.cpp.obj: \
  C:/msys64/mingw64/include/c++/15.2.0/bits/istream.tcc \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyArray.h \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/IPrintable.h \
- D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/ISerializable.h
+ D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/ISerializable.h \
+ D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h
