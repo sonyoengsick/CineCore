@@ -341,9 +341,9 @@ int CMyString::Find(const CMyString &sub) const
 }
 
 // Tách chuỗi hiện tại thành mảng CMyArray<CMyString> dựa theo ký tự phân cách delimiter
-CMyArray<CMyString> CMyString::Split(char delimiter) const
+CMyArray <CMyString> CMyString::Split(char delimiter) const
 {
-    CMyArray<CMyString> parts;
+    CMyArray <CMyString> parts;
     if (m_nLength == 0) return parts;
 
     int start = 0;

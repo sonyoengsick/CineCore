@@ -38,7 +38,7 @@ void CStaff::FromFileString(const CMyString &line)
     CMyArray<CMyString> parts = line.Trim().Split('|');
     if (parts.GetSize() < 6)
     {
-        throw std::invalid_argument("Du lieu nhan vien khong hop le!");
+        throw std::invalid_argument("Lỗi dữ liệu nhân viên!");
     }
     m_Id = parts[1].Trim();
     m_FullName = parts[2].Trim();

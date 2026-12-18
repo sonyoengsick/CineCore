@@ -3,12 +3,12 @@
 void CCustomer::UpdateTier()
 {
     if (m_LoyaltyPoints >= 1000)
-        m_Tier = CMyString("DIAMOND");
+        m_Tier = CMyString("Diamond");
     else if (m_LoyaltyPoints >= 500)
-        m_Tier = CMyString("GOLD");
+        m_Tier = CMyString("Gold");
     else if (m_LoyaltyPoints >= 200)
-        m_Tier = CMyString("SILVER");
-    else m_Tier = CMyString("STANDARD");
+        m_Tier = CMyString("Silver");
+    else m_Tier = CMyString("Standard");
         
 }
 CCustomer::CCustomer(const CMyString &id, const CMyString &fullName,
@@ -61,7 +61,7 @@ void CCustomer::FromFileString(const CMyString &line)
     CMyArray<CMyString> parts = line.Trim().Split('|');
     if (parts.GetSize() < 5)
     {
-        throw std::invalid_argument("Du lieu khach hang khong hop le!");
+        throw std::invalid_argument("Lỗi dữ liệu khách hàng!");
     }
     m_Id = parts[1].Trim();
     m_FullName = parts[2].Trim();

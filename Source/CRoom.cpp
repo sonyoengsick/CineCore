@@ -87,7 +87,7 @@ CMyString CRoom::GetBookedStr() const
             }
         }
     }
-    return (res.Length() == 0) ? CMyString("NONE") : res;
+    if  (res.Length() == 0) return CMyString("NONE"); else return res;
 }
 
 void CRoom::LoadBookedStr(const CMyString &s)
@@ -97,10 +97,10 @@ void CRoom::LoadBookedStr(const CMyString &s)
     {
         return;
     }
-    CMyArray<CMyString> tokens = clean.Split(',');
+    CMyArray <CMyString> tokens = clean.Split(',');
     for (int i = 0; i < tokens.GetSize(); ++i)
     {
-        CMyArray<CMyString> coords = tokens[i].Trim().Split('-');
+        CMyArray <CMyString> coords = tokens[i].Trim().Split('-');
         if (coords.GetSize() == 2)
         {
             int r = CUtils::StrtoInt(coords[0].Trim());
