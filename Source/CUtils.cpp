@@ -15,10 +15,10 @@ CMyString CUtils::InttoStr(int n)
     if (isNev) num += num * (-2);
     while (num > 0)
     {
-        tmp[++len] = static_cast<char> ('0' + (num % 10));
+        tmp[len++] = static_cast<char>('0' + (num % 10));
         num /= 10;
     }
-    if (isNev) tmp[++len] = '-';
+    if (isNev) tmp[len++] = '-';
     for (int i = 0; i < len / 2; ++i)
         std::swap(tmp[i], tmp[len - i - 1]);
     tmp[len] = '\0';

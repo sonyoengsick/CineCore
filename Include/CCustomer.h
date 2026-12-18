@@ -3,7 +3,7 @@
 
 #include "CPerson.h"
 
-class CCustomer : private CPerson
+class CCustomer : public CPerson
 {
     private:
         int m_LoyaltyPoints;

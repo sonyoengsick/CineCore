@@ -5,7 +5,7 @@
 #include "IPrintable.h"
 #include "ISerializable.h"
 
-class CPerson : private IPrintable, private ISerializable
+class CPerson : public IPrintable, public ISerializable
 {
     protected:
         CMyString m_Id;
