@@ -145,4 +145,5 @@ CMakeFiles/CINESTAR.dir/Source/CRoom.cpp.obj: \
  C:/msys64/mingw64/include/c++/15.2.0/bits/istream.tcc \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyArray.h \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyMatrix.h \
- D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h
+ D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h \
+ D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h
