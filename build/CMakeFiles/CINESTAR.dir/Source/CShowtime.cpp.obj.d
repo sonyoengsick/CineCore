@@ -148,4 +148,5 @@ CMakeFiles/CINESTAR.dir/Source/CShowtime.cpp.obj: \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/ISerializable.h \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CRoom.h \
  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyMatrix.h \
- D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h
+ D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h \
+ D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h

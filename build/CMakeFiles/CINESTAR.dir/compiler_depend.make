@@ -1249,7 +1249,8 @@ CMakeFiles/CINESTAR.dir/Source/CRoom.cpp.obj: D:/HCMUS/OOP/LYTHUYET/CINESTAR/Sou
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyMatrix.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyString.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CRoom.h \
-  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h
+  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h \
+  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h
 
 CMakeFiles/CINESTAR.dir/Source/CSeat.cpp.obj: D:/HCMUS/OOP/LYTHUYET/CINESTAR/Source/CSeat.cpp \
   C:/msys64/mingw64/include/_mingw.h \
@@ -1557,6 +1558,7 @@ CMakeFiles/CINESTAR.dir/Source/CShowtime.cpp.obj: D:/HCMUS/OOP/LYTHUYET/CINESTAR
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CRoom.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CSeat.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CShowtime.h \
+  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/IPrintable.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/ISerializable.h
 
@@ -2176,6 +2178,7 @@ CMakeFiles/CINESTAR.dir/Source/CTicket.cpp.obj: D:/HCMUS/OOP/LYTHUYET/CINESTAR/S
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyArray.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyString.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CTicket.h \
+  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/IPrintable.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/ISerializable.h
 
@@ -2485,6 +2488,7 @@ CMakeFiles/CINESTAR.dir/Source/CVIPTicket.cpp.obj: D:/HCMUS/OOP/LYTHUYET/CINESTA
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyArray.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CMyString.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CTicket.h \
+  D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CUtils.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/CVIPTicket.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/IPrintable.h \
   D:/HCMUS/OOP/LYTHUYET/CINESTAR/Include/ISerializable.h
